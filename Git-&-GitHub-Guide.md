@@ -4,7 +4,8 @@ Important: In this class, the use of [...] in the guides or milestones means tha
 For example:
 I will replace [Your Name] with Prithvi Chowhan and not [Prithvi Chowhan].
 
-Cloning a GitHub Repository
+# Cloning a GitHub Repository
+
 To clone a repository from GitHub, navigate to the main page of the repository on GitHub and click on Clone or download.
 
 Once the dialog box opens, click on the copy button.
@@ -14,7 +15,9 @@ Navigate to the location you want to clone the repository.
 To list the files in the current directly, type ls and press Enter.
 To change the current directory, type cd followed by the location of desired directory. For example, if the current directory has a folder named CS372E and CS327E in turn contains the folder Assignment_1, then the command would be cd CS327E\Assignment_1 on Windows and cd CS327E/Assignment_1 on MAC.
 Once you have navigated to the desired location, enter the following command by replacing [INSERT CLONE LINK HERE] with the link you copied for your repository and press Enter: git clone [INSERT CLONE LINK HERE]
-Creating README.md
+
+# Creating README.md
+
 Navigate to the main page of your repository on GitHub and click on Add README.
 
 Once the text editor has opened, you can edit the README to enter your team information as follows:
@@ -28,3 +31,23 @@ Prithvi Chowhan, chowdanp, chowhan@utexas.edu
 Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your details. To insert a line break, use \ at the end of the line. Markdown does not automatically recognize line breaks through the Enter & Return keys.
 
 Once you have input all your details, click on Commit New File at the bottom of the page.
+
+# Committing and Pushing to Repository
+
+To create a commit, navigate to the repository you cloned on your device and add all the desired files you wish to be committed using the git add command. For example, git add cs327e.txt will add cs327e.txt to the commit. If you want to add all the files in the current directory to your commit, you can use git add ..
+Next, create the commit using the git commit command followed by a short message describing the commit. For example, git commit -m "First Commit".
+Once you have created the commit, type git push and press Enter. At this stage you may be asked to enter your GitHub username and password. Please enter them when prompted. Note: While entering the password on the command line you will not be able to see asterisks as you normally see in other inputs of password. If you're using Git Bash, a dialog box may open up prompting you for the password.
+Once the authentication process is done, your commit will be pushed to your repository.
+
+# Resolving Merge Conflicts
+
+You can find out what a merge conflict is [here](https://imagej.net/Git_Conflicts). It is always advised in this class to use git pull before pushing your changes to you remote repository on GitHub so that your local repository is up to date with the remote one. This will greatly reduce the chances of a merge conflict.
+
+To find the files that have a merge conflict, navigate to you repository on the command line and type git status. This will list out the current status of the local repository by comparing it with the remote one. The section name both modified: will list the files that have a merge conflict.
+Open the files that have a merge conflict in your desired editor and look for the <<<<<<<, ======= & >>>>>>>. The text between these indicators will highlight the merge conflicts.
+The text between <<<<<<< & ======= will highlight your changes and the text between ======= & >>>>>>> will highlight the changes made by somebody else.
+To resolve the conflict, choose the changes you want to keep and delete the other changes along with <<<<<<<, ======= & >>>>>>>.
+Next follow the same process of adding, committing and pushing to resolve the merge conflict.
+git add .
+git commit -m "[INSERT COMMIT MESSAGE HERE]"
+git push
