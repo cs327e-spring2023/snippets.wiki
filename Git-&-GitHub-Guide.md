@@ -43,11 +43,11 @@ Once the authentication process is done, your commit will be pushed to your repo
 
 You can find out what a merge conflict is [here](https://imagej.net/Git_Conflicts). **It is always advised in this class to use git pull before pushing your changes to you remote repository on GitHub so that your local repository is up to date with the remote one. This will greatly reduce the chances of a merge conflict.**
 
-To find the files that have a merge conflict, navigate to you repository on the command line and type git status. This will list out the current status of the local repository by comparing it with the remote one. The section name both modified: will list the files that have a merge conflict.
-Open the files that have a merge conflict in your desired editor and look for the <<<<<<<, ======= & >>>>>>>. The text between these indicators will highlight the merge conflicts.
-The text between <<<<<<< & ======= will highlight your changes and the text between ======= & >>>>>>> will highlight the changes made by somebody else.
-To resolve the conflict, choose the changes you want to keep and delete the other changes along with <<<<<<<, ======= & >>>>>>>.
-Next follow the same process of adding, committing and pushing to resolve the merge conflict.
+1. To find the files that have a merge conflict, navigate to you repository on the command line and type git status. This will list out the current status of the local repository by comparing it with the remote one. The section name both modified: will list the files that have a merge conflict.
+2. Open the files that have a merge conflict in your desired editor and look for the <<<<<<<, ======= & >>>>>>>. The text between these indicators will highlight the merge conflicts.
+3. The text between <<<<<<< & ======= will highlight your changes and the text between ======= & >>>>>>> will highlight the changes made by somebody else.
+4. To resolve the conflict, choose the changes you want to keep and delete the other changes along with <<<<<<<, ======= & >>>>>>>.
+5. Next follow the same process of adding, committing and pushing to resolve the merge conflict.
  git add .
  git commit -m "[INSERT COMMIT MESSAGE HERE]"
  git push
