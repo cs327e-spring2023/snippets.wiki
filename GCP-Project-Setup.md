@@ -1,0 +1,14 @@
+Follow these steps to create and set up your GCP project for this class.
+
+**Create project**
+1. Go to the [GCP Console](https://console.cloud.google.com/) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding.
+2. Once you have signed in, a GCP project will be created by the name of 'My First Project'. The name of this project needs to be changed to your chosen group name (group name == GitHub repo name == GCP project name).
+3. To rename the GCP project, change the context of your console to My First Project. This can be done by clicking on the dropdown menu on the top navigation bar, right next to the Google Cloud heading.
+4. Once the context has been changed, click on the three dots (Settings and utilities menu) on the top-right of the blue navigation bar and click on 'Project Settings' in the dropdown.
+5. Under Settings, you will be able to change the Project name. Change the Project Name to your team name. Once you have changed the Project Name, click Save.
+
+**Grant permissions on your project**
+6. Click on the navigation menu on the top-left corner, select **IAM & Admin**, and navigate to the **IAM** menu (at top of left panel).
+7. Click on **Grant Access** to add the instructors staff account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
+8. Enter [cs327e.spring2023@gmail.com](mailto:cs327e.spring2023@gmail.com) in the **New principals** input box. Under **Assign roles**, in the Role input box, scroll down to select **Project** and assign the **Owner** role to this email account.
+9. Repeat step 8 with your partner's gmail account to grant him/her ownership access to your joint GCP project.
