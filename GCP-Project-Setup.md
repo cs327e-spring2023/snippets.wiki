@@ -19,16 +19,16 @@ Follow these steps to create and set up your GCP project for this class.
 10. Click on the navigation menu (three bars) on the top-left corner, select **Billing**.
 11. From the Billing overview page, click on the 'Budgets & alerts' link on the left-hand side of the page.
 12. Click on the 'Create Budget' button and fill out the form as follows:
-Budget name: Credits budget
-Time range: Monthly
-Projects: All projects
-Services: All services
-Uncheck Discounts
-Uncheck Promotions and others
-(Click NEXT)
-Budget type: Specified amount
-Target amount: $50
-(Click NEXT)
-Keep the default alert threshold rules of 50%, 90%, and 100%
-Make sure that 'Email alerts to billing admins and users' is checked
-Click the FINISH button
+* Budget name: Credits budget
+* Time range: Monthly
+* Projects: All projects
+* Services: All services
+* Uncheck Discounts
+* Uncheck Promotions and others
+* (Click NEXT)
+* Budget type: Specified amount
+* Target amount: 0
+* (Click NEXT)
+* Keep the default alert threshold rules of 50%, 90%, and 100%
+* Make sure that 'Email alerts to billing admins and users' is checked
+* Click the FINISH button
