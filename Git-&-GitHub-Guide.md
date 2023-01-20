@@ -21,6 +21,7 @@ Once you have navigated to the desired location, enter the following command by 
 Navigate to the main page of your repository on GitHub and click on Add README.
 
 Once the text editor has opened, you can edit the README to enter your team information as follows:
+
 <your full name>, <your UT EID>, <your email>
 <partner’s full name>, <partner’s EID>, <partner’s email>
 
