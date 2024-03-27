@@ -8,4 +8,5 @@ Follow these instructions to set up your Firestore environment for this class.
 * In the Location type, choose Region drop-down, select us-west3 (Salt Lake City)
 * Click the create database button.
 * After a few seconds, you should see "Your database is ready".
+
 That's it, you're done.
