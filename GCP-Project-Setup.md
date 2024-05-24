@@ -11,7 +11,7 @@ Follow these steps to create and set up your GCP project for this class.
 
 6. Click on the navigation menu on the top-left corner, select **IAM & Admin**, and navigate to the **IAM** menu (at top of left panel).
 7. Click on **Grant Access** to add the instructors staff account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
-8. Enter cs327e.spring2024@gmail.com in the **New principals** input box. Under **Assign roles**, in the Role input box, scroll down to select **Project** and assign the **Owner** role to this email account. 
+8. Enter cs327e.summer2024@gmail.com in the **New principals** input box. Under **Assign roles**, in the Role input box, scroll down to select **Project** and assign the **Owner** role to this email account. 
 9. Repeat step 8 with your partner's gmail account to grant him/her ownership access to your joint GCP project.
 
 **Create billing alert**
@@ -37,5 +37,5 @@ Follow these steps to create and set up your GCP project for this class.
 
 13. Still on the billing page, navigate to to the left side menu. Scroll to the bottom of the menu and select **Account Management**
 14. Once on this page, on the right hand side there is an info panel titled **My Billing Account**. Click the button that says **Add Principal**
-15. Enter cs327e.spring2024@gmail.com in the **New principals** input box.
+15. Enter cs327e.summer2024@gmail.com in the **New principals** input box.
 16. Under assign roles, select **Billing Account Administrator** from the billing category, and hit save. 
