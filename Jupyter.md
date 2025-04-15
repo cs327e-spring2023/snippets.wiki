@@ -1,0 +1,16 @@
+Follow this guide to set up your Jupyter notebook environment for this class.
+1. Go to the [GCP console](https://console.cloud.google.com/).
+1. Type "Vertex AI" in the search bar and go to the Vertex AI page.
+1. Click on Workbench from the left-hand menu.
+1. You should see an Enable Notebooks API link at the top of the page. Click on it to enable this API.
+1. Once the API is enabled, click on the + New Notebook button at the top of the page.
+1. On the new notebook screen, enter a name for your notebook VM (e.g. notebook).
+1. For the region, choose us-central1 (Iowa) and for the zone, accept the default value.
+1. For the OS, choose Debian 11.
+1. For the environment, choose Python 3 (with Intel MKL).
+1. Keep the defaults for network (default) and machine type (n1-standard-4).
+1. Change the disk size to the smallest (5 GB).
+1. Do not change any other settings.
+1. Click the Create button at the bottom of the page to create your instance.
+1. Once your instance comes up, click on the OPEN JUPYTERLAB link to open it.
+1. Your Jupyter Lab setup is complete, you can go back to the MySQL guide to finish the setup.
