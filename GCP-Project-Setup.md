@@ -1,18 +1,20 @@
 Follow these steps to create and set up your GCP project for this class.
 
 **Create project**
+
 1. Go to the [GCP Console](https://console.cloud.google.com/) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding.
-2. Once you have signed in, a GCP project will be created (GCP will create one named 'My First Project'). 
-3. If needed later, to create a new GCP project, start by clicking on the dropdown menu on the top navigation bar, to the right of the 'Google Cloud' heading. In the pop-up, click on 'New project'. The name of your project will need to be the same as your chosen group name (group name == GitHub repo name == GCP project name). Please do not use underscores in the name, not allowed by GCP. Leave the Location as is.
-4. NOTE: TO RENAME A PROJECT, select it and click on the three vertical dots on the top-right of the navigation bar (the Settings and utilities menu, next to your account badge) and click on 'Project Settings' in the dropdown.
-4.1. THEN: Under Settings, you will be able to change the Project name. Change the Project Name to your group name. Once you have changed the Project Name, click Save.
+2. Once you have signed in, a GCP project will be created. GCP will create one named 'My First Project'. 
+3. The name of your project will need to be the same as your chosen group name (group name == GitHub repo name == GCP project name). Please do not use underscores in the name, not allowed by GCP. So, you will need to rename your GCP project. 
+TO RENAME A PROJECT: Select it and click on the three vertical dots on the top-right of the navigation bar (the Settings and utilities menu, next to your account badge) and click on 'Project Settings' in the dropdown. Under Settings, you will be able to change the Project name. Change the Project Name to your group name. Once you have changed the Project Name, click Save.
+4. If needed later, to create a new GCP project, start by clicking on the dropdown menu on the top navigation bar, to the right of the 'Google Cloud' heading. In the pop-up, click on 'New project'. Leave the Location as is.
 
 **Grant permissions on your project**
 
-6. Click on the navigation menu on the top-left corner, select **IAM & Admin**, and navigate to the **IAM** menu (at top of left panel).
-7. Click on **Grant Access** to add your partner's account as a co-owner of your joint GCP Project. This will give him/her ownership access to the GCP Project for team work.
-8. Enter your partner's gmail account in the **New principals** input box. 
-9. Under **Assign roles**, in the Role input box, scroll down to select **Project** and assign the **Owner** role to this email account. 
+5. Click on the navigation menu on the top-left corner, select **IAM & Admin**, and navigate to the **IAM** menu (at top of left panel).
+6. Click on **Grant Access** in the center panel to add your partner's account as a co-owner of your joint GCP Project. This will give him/her ownership access to the GCP Project for team work.
+7. Enter your partner's gmail account in the **New principals** input box. 
+8. Under **Assign roles**, in the Role input box, scroll down to select **Project** and assign the **Owner** role to this email account.
+9. Click on the **Save** button.
 
 **Create billing alert**
 
