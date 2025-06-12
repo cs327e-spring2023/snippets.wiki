@@ -19,7 +19,7 @@ TO RENAME A PROJECT: Select it and click on the three vertical dots on the top-r
 **Create billing alert**
 
 10. Click on the navigation menu (three bars) on the top-left corner, select **Billing**.
-11. From the Billing overview page, click on the 'Budgets & alerts' link on the left-hand side of the page.
+11. From the Billing overview page, it will prompt you to link your 'Billing Account for Education' to your project. Then, click on the 'Budgets & alerts' link on the left-hand side of the page. 
 12. Click on the 'Create Budget' button and fill out the form as follows:
 * Budget name: Credits budget
 * Time range: Monthly
