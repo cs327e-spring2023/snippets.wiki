@@ -25,8 +25,8 @@ TO RENAME A PROJECT: Select it and click on the three vertical dots on the top-r
 * Time range: Monthly
 * Projects: All projects
 * Services: All services
-* Uncheck Discounts
-* Uncheck Promotions and others
+* Uncheck Saving programs
+* Uncheck Other savings
 * (Click NEXT)
 * Budget type: Specified amount
 * Target amount: 50
