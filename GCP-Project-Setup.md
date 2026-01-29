@@ -2,7 +2,7 @@ Follow these steps to create and set up your GCP project for this class.
 
 **Create project**
 
-1. Go to the [GCP Console](https://console.cloud.google.com/) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding.
+1. Go to the [GCP Console](https://console.cloud.google.com/) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding. Note: It must be a gmail account that can share a GCP project.
 2. Once you have signed in, a GCP project may be created. GCP may create one named 'My First Project'. If one is not auto-created, start by clicking on the dropdown menu on the top navigation bar, to the right of the 'Google Cloud' heading. In the pop-up, click on 'New project'. Leave the Location as is.
 3. The name of your project will need to be the same as your chosen repository name (GitHub repo name == GCP project name). Please do not use underscores in the project name, not allowed by GCP. So, you will need to rename your GCP project. **Take a screenshot of your GCP project name.**
 TO RENAME A PROJECT: Select it and click on the three vertical dots on the top-right of the navigation bar (the Settings and utilities menu, next to your account badge) and click on 'Project Settings' in the dropdown. Under Settings, you will be able to change the Project name. Change the Project Name to your group name. Once you have changed the Project Name, click Save.
