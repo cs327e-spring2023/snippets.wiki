@@ -1,7 +1,7 @@
 Follow this guide to set up your Jupyter notebook environment for this class.
 1. Go to the [GCP console](https://console.cloud.google.com/).
-1. Type "Vertex AI" in the search bar and go to the Vertex AI page.
-1. Click on Workbench from the left-hand menu.
+1. Type "Vertex AI" in the GCP search bar and go to the Vertex AI page (or scroll down to find it on the left navigation panel).
+1. Click on Workbench from the left-hand menu  (scroll down to find it under the Notebooks heading).
 1. You should see an Enable Notebooks API link at the top of the page. Click on it to enable this API.
 1. Once the API is enabled, make sure the "View:" line has the Instances tab highlighted.
 1. Click on the "+ Create New" button near the top of the page.
