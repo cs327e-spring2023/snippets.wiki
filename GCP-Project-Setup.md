@@ -11,7 +11,7 @@ TO RENAME A PROJECT: Select it and click on the three vertical dots on the top-r
 **Grant permissions on your project**
 
 5. Click on the navigation menu on the top-left corner, select **IAM & Admin**, and navigate to the **IAM** menu (at top of left panel).
-6. Click on **Grant Access** in the center panel to add your partner's account as a co-editor of your joint GCP Project. This will give him/her ownership access to the GCP Project for team work.
+6. Click on **Grant Access** in the center panel to add your partner's account as a co-editor of your joint GCP Project. This will give him/her editor access to the GCP Project for team work.
 7. Enter your partner's gmail account in the **New principals** input box. 
 8. Under **Assign roles**, in the Role input box, scroll down to select **Project** and assign the **Editor** role to this email account.
 9. Click on the **Save** button.
