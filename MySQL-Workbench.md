@@ -4,6 +4,7 @@ Step 1: Install MySQL Workbench
 	1	Open the DMG file: Double-click the downloaded .dmg file (image_0cGFTn.png, image_2kdM-_.png). A new window will pop up showing the MySQL Workbench icon and a shortcut to your Applications folder.
 	2	Drag and Drop: Click and hold the MySQL Workbench icon, then drag it directly into the Applications folder icon in that same window.
 	3	Wait for completion: macOS will copy the application files over. Once completed, you can unmount (eject) the DMG file from your desktop.
+
 Step 2: Open for the First Time
 
 	1	Open your Applications folder and click on MySQL Workbench.
