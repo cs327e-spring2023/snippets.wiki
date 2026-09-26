@@ -5,7 +5,7 @@ Follow these steps to create and set up your GCP project for this class.
 1. Go to the [GCP Console](https://console.cloud.google.com/) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding. Note: It must be a gmail account that can host a GCP project.
 2. Once you have signed in, a GCP project may be created. GCP may create one named 'My First Project'. If one is not auto-created, start by clicking on the dropdown menu on the top navigation bar, to the right of the 'Google Cloud' heading. In the pop-up, click on 'New project'. Leave the Location as is.
 3. Change the GCP Project Name to your Canvas group name. 
-Select it and click on the three vertical dots on the top-right of the navigation bar (the Settings and utilities menu, next to your account badge) and click on 'Project Settings' in the dropdown. Under Settings, you will be able to change the Project name. In the new name of your GCP project, do not include underscores as it is not allowed by GCP. Once you have changed the Project Name, click Save.
+Select your project from the list and click on the three vertical dots on the top-right of the navigation bar (the Settings and utilities menu, next to your account badge) and click on 'Project Settings' in the dropdown. Under Settings, you will be able to change the Project name. In the new name of your GCP project, do not include underscores as it is not allowed by GCP. Once you have changed the Project Name, click Save.
 
 **Take a screenshot of your new GCP project name.**
 
